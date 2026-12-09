@@ -1,20 +1,20 @@
 {
-  "name": "ntropy_sdk",
-  "package": "ntropy_sdk",
-  "version": "1.0.0",
-  "title": "مكتبة ntropy_sdk — مكتبة ntropy_sdk للغة APL للغة APL",
-  "description": "مكتبة ntropy_sdk للغة APL. كلمات عربية للغة APL تلف حزمة ntropy_sdk.",
-  "entry": "ntropy_sdk_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ntropy_sdk"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ntropy_sdk"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ntropy_sdk"
+ "name": "ntropy_sdk",
+ "package": "ntropy_sdk",
+ "version": "1.0.0",
+ "title": "مكتبة ntropy_sdk للغة APL",
+ "description": "مكتبة ntropy_sdk للغة APL. كلمات عربية للغة APL تلف حزمة ntropy_sdk.",
+ "entry": "ntropy_sdk_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ntropy_sdk"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ntropy_sdk"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ntropy_sdk"
 }
