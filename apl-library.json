@@ -3,7 +3,7 @@
  "package": "ntropy_sdk",
  "version": "1.0.0",
  "title": "مكتبة ntropy_sdk للغة APL",
- "description": "مكتبة ntropy_sdk للغة APL. كلمات عربية للغة APL تلف حزمة ntropy_sdk.",
+ "description": "تصنيف المعاملات البنكية عبر Ntropy بأسماء عربية: الحسابات والدفعات والفئات.",
  "entry": "ntropy_sdk_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
