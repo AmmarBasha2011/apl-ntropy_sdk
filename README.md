@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة ntropy_sdk للغة APL
 
 مكتبة ntropy_sdk للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ntropy_sdk`.
